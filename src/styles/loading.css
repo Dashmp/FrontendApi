@@ -1,0 +1,40 @@
+/* src/styles/loading.css */
+/* Este archivo no necesita mucha modificación si ya usa variables globales */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    /* Usamos el color de fondo global */
+    background: var(--color-bg-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loading-content {
+    text-align: center;
+}
+
+.loading-dots {
+    font-size: 3rem;
+    letter-spacing: 10px;
+    /* Usamos color neón */
+    color: var(--color-primary-neon);
+    font-weight: bold;
+    line-height: 1;
+    text-shadow: var(--shadow-neon-primary);
+}
+
+.loading-dot {
+    display: inline-block;
+    opacity: 0.3;
+}
+
+.loading-content p {
+    margin-top: 1rem;
+    color: var(--color-text-light);
+    font-size: 1.1rem;
+}

@@ -1,0 +1,138 @@
+/* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    /* Colores base */
+    --color-bg-dark: #120A2E;
+    /* Púrpura muy oscuro, casi negro */
+    --color-primary-neon: #00FFFF;
+    /* Cian */
+    --color-secondary-neon: #FF00FF;
+    /* Magenta */
+    --color-text-light: #E0F7FA;
+    /* Blanco azulado */
+    --color-card-bg: rgba(20, 0, 40, 0.9);
+    /* Fondo de tarjeta transparente oscuro */
+
+    /* Estilos */
+    --shadow-neon-primary: 0 0 15px rgba(0, 255, 255, 0.6);
+    --shadow-neon-secondary: 0 0 15px rgba(255, 0, 255, 0.6);
+    --border-radius-futuristic: 4px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Space Mono', monospace;
+    /* Fuente tecnológica */
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    min-height: 100vh;
+}
+
+/* --- Login/Register Pages (Inspirado en tu login.css) --- */
+
+.register-page,
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Degradado de fondo con efecto de profundidad */
+    background: radial-gradient(circle at center, #2e0861 0%, var(--color-bg-dark) 100%);
+    padding: 1rem;
+}
+
+.register-box,
+.login-box {
+    background: var(--color-card-bg);
+    backdrop-filter: blur(5px);
+    /* efecto vidriería (opcional) */
+    border: 1px solid var(--color-primary-neon);
+    box-shadow: var(--shadow-neon-primary), var(--shadow-neon-secondary);
+    color: var(--color-text-light);
+}
+
+.register-box h2,
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary-neon);
+    text-shadow: var(--shadow-neon-primary);
+    letter-spacing: 2px;
+}
+
+.form-group label {
+    color: var(--color-primary-neon);
+    font-weight: 700;
+}
+
+.form-group input,
+.login-box input {
+    background: rgba(0, 255, 255, 0.05);
+    border: 1px solid var(--color-primary-neon);
+    color: var(--color-text-light);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.login-box input:focus {
+    border-color: var(--color-secondary-neon);
+    box-shadow: 0 0 8px var(--color-secondary-neon);
+    outline: none;
+}
+
+.btn-registrar,
+.login-box button {
+    background: linear-gradient(90deg, var(--color-primary-neon), var(--color-secondary-neon));
+    color: var(--color-bg-dark);
+    /* Texto oscuro para contraste */
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.btn-registrar:hover,
+.login-box button:hover {
+    background: linear-gradient(90deg, var(--color-secondary-neon), var(--color-primary-neon));
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px var(--color-secondary-neon);
+}
+
+.login-link a,
+.register-link a {
+    color: var(--color-secondary-neon);
+    text-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+.error {
+    color: #FF69B4;
+    /* Rosa neón para errores */
+    text-shadow: 0 0 5px #FF69B4;
+}
+
+.success {
+    color: #39FF14;
+    /* Verde neón para éxito */
+    text-shadow: 0 0 5px #39FF14;
+}
+
+/* --- Loading Screen (Inspirado en tu loading.css) --- */
+
+.loading-overlay {
+    background: var(--color-bg-dark);
+}
+
+.loading-dots {
+    color: var(--color-primary-neon);
+    text-shadow: var(--shadow-neon-primary);
+}
+
+.loading-content p {
+    color: var(--color-text-light);
+    letter-spacing: 1px;
+}
